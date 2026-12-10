@@ -206,3 +206,4 @@ alias pgld='psql -h db.cluster.learningbymachine.com -p 9999 -U postgres -d'
 alias scyl='cqlsh 172.25.59.2 $(cat ~/.cqlcli )'
 alias scyle='cqlsh 172.25.59.2 $(cat ~/.cqlcli ) -e'
 alias mc="SHELL=/bin/sh mc"
+
