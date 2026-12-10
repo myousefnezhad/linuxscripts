@@ -121,7 +121,7 @@ if (( $EN_PYTHON != 0 )); then
     fi
     unset __conda_setup
     if (( $DI_CONDA_BASE != 0 )); then
-      conda config --set auto_activate_base false
+      conda config --set auto_activate false
     else
       conda config --set auto_activate_base true
     fi
